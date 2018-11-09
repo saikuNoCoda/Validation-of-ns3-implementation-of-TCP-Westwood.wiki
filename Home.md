@@ -6,7 +6,7 @@
 ### Week 1: 27 October 2018 - 29 October 2018
 - Installed ns3 and DCE.
 
-### Week 2: 30 October 2018 - 09 November 2018
+### Week 2: 30 October 2018 - 08 November 2018
 - Ran the dumbbell topology in TCP Westwood on linux and ns3 stack.
 - We obtained the graph(congestion window and queue size) for both the stacks.<br>
 #### Detailed work:-<br>
@@ -20,6 +20,12 @@
 - Currently we are understanding the tcp westwood code for both linux and ns3.<br>
 - We are finding out the parameters which are affecting the congestion graphs in both ns3 and linux.<br>
 
+### Week 2: 9 November 2018 - 
+- We tried to plot a graph by changing the value of alpha in NS3 to 0.875 as linux code uses 0.875 as it's alpha value. We got no change in the graph.
+- Discussion on paper, We found out that alpha (which is time varying coefficient at a particular tk) is hardcoded in both NS3 and LINUX. But from research paper we concluded that alpha should change dynamically i.e. it should be dependent on delta t. There is a lot of confusion on that.
 
 
 
+
+
+***
