@@ -21,7 +21,7 @@
 - We are finding out the parameters which are affecting the congestion graphs in both ns3 and linux.<br>
 
 ### Week 2: 9 November 2018 - 
-- We tried to plot a graph by changing the value of alpha in NS3 to 0.875 as linux code uses 0.875 as it's alpha value. We got no change in the graph.
+- We tried to plot a graph by changing the value of alpha in NS3 to 0.875 as linux code uses 0.875 as it's alpha value. We got no change in the graph for the topology in ns3. But when we changed the alpha of linux from 0.875 to 0.9 there we got change in the graph for the topology in linux.
 - Discussion on paper, We found out that alpha (which is time varying coefficient at a particular tk) is hardcoded in both NS3 and LINUX. But from research paper we concluded that alpha should change dynamically i.e. it should be dependent on delta t. There is a lot of confusion on that.
 
 
