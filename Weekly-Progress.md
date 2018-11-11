@@ -24,11 +24,20 @@
 - We tried to plot a graph by changing the value of alpha in NS3 to 0.875 as linux code uses 0.875 as it's alpha value. We got no change in the graph for the topology in ns3. But when we changed the alpha of linux from 0.875 to 0.9 there we got change in the graph for the topology in linux.
 - Discussion on paper, We found out that alpha (which is time varying coefficient at a particular tk) is hardcoded in both NS3 and LINUX. But from research paper we concluded that alpha should change dynamically i.e. it should be dependent on delta t. There is a lot of confusion on that.
 - Changed value of alpha in linux to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.875 got no difference in graph for 20sec. 
--------------------------- GRPAHS
-- Changed value of alpha in ns3 to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.9 got no difference in graph for 20sec. 
--------------------------- GRPAHS
-- Changed value of alpha in ns3 to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.875 got some kind of similar pattern in both graphs. 
--------------------------- GRPAHS
+<br> <h4> Congestion Window </h4>
+![Congestion Window](https://user-images.githubusercontent.com/37220320/48315296-4fe82a00-e5fa-11e8-97f8-b300946f2131.png)
+- Changed value of alpha in ns3 to 0.875 and build the gfc-dumbell to see changes in graph as linux implementation has alpha value set to 0.875 got no difference in graph for 20sec. 
+<br> <h4> Congestion Window </h4>
+![Congestion Window](https://user-images.githubusercontent.com/37220320/48315292-48288580-e5fa-11e8-9ee5-c794a94e75a0.png)
+- When FACK, SACK, DSACK, ECN was disabled we got very rigourous graph that was not at all matching.
+<br> <h4> Congestion Window </h4>
+![Congestion Window](https://user-images.githubusercontent.com/37220320/48315296-4fe82a00-e5fa-11e8-97f8-b300946f2131.png)
+- We tried to make some changes in tcp-westwood linux code and tried to make it similar to what was written in ns3 i.e. we applied filter on bandwidth in linux only one time and then we build that code and got the same result, only change was graph was less continuous than previous graph
+- When SACK, ECN is enabled and FACK, DSACK is disabled we got graph with similar patterns.
+<br> <h4> Congestion Window </h4>
+    ![congection window](https://user-images.githubusercontent.com/37220320/48315142-858c1380-e5f8-11e8-9594-6381b611f844.png)
+<br> <h4> Queue Size </h4>
+    ![Queue size](https://user-images.githubusercontent.com/37220320/48315158-bf5d1a00-e5f8-11e8-940b-f884af04280a.png)
  
 
 ***
