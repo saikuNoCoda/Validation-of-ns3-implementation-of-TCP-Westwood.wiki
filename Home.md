@@ -20,12 +20,15 @@
 - Currently we are understanding the tcp westwood code for both linux and ns3.<br>
 - We are finding out the parameters which are affecting the congestion graphs in both ns3 and linux.<br>
 
-### Week 2: 9 November 2018 - 
+### Week 2: 9 November 2018 - 12 November 2018
 - We tried to plot a graph by changing the value of alpha in NS3 to 0.875 as linux code uses 0.875 as it's alpha value. We got no change in the graph for the topology in ns3. But when we changed the alpha of linux from 0.875 to 0.9 there we got change in the graph for the topology in linux.
 - Discussion on paper, We found out that alpha (which is time varying coefficient at a particular tk) is hardcoded in both NS3 and LINUX. But from research paper we concluded that alpha should change dynamically i.e. it should be dependent on delta t. There is a lot of confusion on that.
-
-
-
-
+- Changed value of alpha in linux to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.875 got no difference in graph for 20sec. 
+-------------------------- GRPAHS
+- Changed value of alpha in ns3 to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.9 got no difference in graph for 20sec. 
+-------------------------- GRPAHS
+- Changed value of alpha in ns3 to 0.9 and build the gfc-dumbell to see changes in graph as ns3 implementation has alpha value set to 0.875 got some kind of similar pattern in both graphs. 
+-------------------------- GRPAHS
+ 
 
 ***
