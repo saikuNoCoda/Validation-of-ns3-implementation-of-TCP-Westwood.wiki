@@ -8,5 +8,21 @@
  ● It uses the bandwidth estimate directly to derive window instead using it to compute the backlog<br>
  ● TCPW can't distinguish between buffer overflow loss and random loss</h3><br>
  ● Some TCP uses snoop protocol thus help from intermediate routers for estimation but TCPW doesn't require any such thing thus preserving end to end estimation principle<br>
+### Algorithm for N Duplicate Acks
+if (n DUPACKs are received)<br>
+ssthresh = (BWE*RTTmin)/seg_size;<br>
+if (cwin>ssthresh) /* congestion avoid.<br>
+*/<br>
+cwin = ssthresh;<br>
+endif<br>
+endif<br>
+### Algorithm for Timeout Expiration
+if (coarse timeout expires)<br>
+ssthresh = (BWE*RTTmin)/seg_size;<br>
+if (ssthresh < 2)<br>
+ssthresh = 2;<br>
+endif;<br>
+cwin = 1;<br>
+endif<br>
 ### Reference <br>
 <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=965869"> TCP Westwood: Congestion Window Control Using Bandwidth Estimation </a>
