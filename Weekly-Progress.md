@@ -34,6 +34,7 @@
 ![Congestion Window](https://user-images.githubusercontent.com/37220320/48315543-b6bb1280-e5fd-11e8-93db-7402ab8b1152.png)
 - We tried to make some changes in tcp-westwood linux code and tried to make it similar to what was written in ns3 i.e. we applied filter on bandwidth in linux only one time and then we build that code and got the same result, only change was graph was less continuous than previous graph
 - When SACK, ECN is enabled and FACK, DSACK is disabled and increased the simulation for 50 secs, we got graph with similar patterns.
+- When we again disabled ECN, we got the same graph as ECN is not required in TCP westwood. So whether ECN was enabled or disabled we got the same graph.
 <br> <h4> Congestion Window </h4>
     ![congection window](https://user-images.githubusercontent.com/37220320/48315142-858c1380-e5f8-11e8-9594-6381b611f844.png)
 <br> <h4> Queue Size </h4>
